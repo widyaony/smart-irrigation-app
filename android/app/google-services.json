@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "362018672533",
+    "firebase_url": "https://smart-monitor-iot-9c79b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-monitor-iot-9c79b",
+    "storage_bucket": "smart-monitor-iot-9c79b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362018672533:android:cd90e31d9f6dab6032b09c",
+        "android_client_info": {
+          "package_name": "com.example.smart_irrigation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCi96EzNfeQrYOm6lwmtRkVDpe1PsyBgfw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362018672533:android:970c53603c3da25832b09c",
+        "android_client_info": {
+          "package_name": "com.example.system_irigation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCi96EzNfeQrYOm6lwmtRkVDpe1PsyBgfw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
